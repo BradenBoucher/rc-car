@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.bin
+*.eep
+*.lst
+*.map
+
+# Fusion 360
+*.f3d.bak
+*.f3z.bak
+
+# Office lock files
+~$*.docx
+~$*.pdf
+
+# Python (the CAD build scripts may live here later)
+__pycache__/
+*.pyc
+.venv/
+venv/
